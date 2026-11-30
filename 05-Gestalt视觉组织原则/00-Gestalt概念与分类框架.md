@@ -1,7 +1,8 @@
 # Gestalt（格式塔）视觉组织原则｜概念定义与研究目录（正式目录初版）
 
-> **版本：** V1.0（2026-11-23，目录与定义框架初始化）。部分案例及实证测试记录仍待后续补充。
-> **用途：** 信息图形设计的知觉组织知识库，而不是新的信息图形类型学。
+> **版本：** V1.0（2026-11-23 初始化，2026-11-29 扁平化整理）。部分案例及实证测试记录仍待后续补充。
+> **用途：** 信息图形与视觉设计的知觉组织知识库，而不是新的信息图形类型学。
+> **模块导航：** 12 项原则详表见 `./01-规则库/`（[G01](./01-规则库/G01-接近律-Proximity.md) · [G02](./01-规则库/G02-相似律-Similarity.md) · [G03](./01-规则库/G03-良好连续律-Good-Continuation.md) · [G04](./01-规则库/G04-共同命运律-Common-Fate.md) · [G05](./01-规则库/G05-共同区域律-Common-Region.md) · [G06](./01-规则库/G06-连接律-Connectedness.md) · [G07](./01-规则库/G07-同步律-Synchrony.md) · [G08](./01-规则库/G08-闭合律-Closure.md) · [G09](./01-规则库/G09-对称律-Symmetry.md) · [G10](./01-规则库/G10-平行律-Parallelism.md) · [G11](./01-规则库/G11-图底关系-Figure–Ground-Organization.md) · [G12](./01-规则库/G12-良好形态原则-Prägnanz.md)）｜[02 案例库索引](./02-案例库索引.md)｜[03 跨原则对照实验](./03-跨原则对照实验.md)｜[04 设计实践经验汇编](./04-设计实践经验汇编.md)
 
 ## 1. 概念定义
 
@@ -196,4 +197,4 @@
 - Nielsen Norman Group. *Gestalt* 专题及视觉设计条目：https://www.nngroup.com/topic/gestalt/
 - Interaction Design Foundation. *The Gestalt Principles*（面向设计实践的扩展性列表）：https://ixdf.org/literature/topics/gestalt-principles
 
-**目录变更（2026-11-24）：** ISOTYPE 自 02 独立为 `03-ISOTYPE信息图`；统计图形分析、Gestalt 与主题设计工作流依次顺延为 04、05、06，保留既有资料。
+**目录变更（2026-11-29）：** ISOTYPE 独立为 `03`、统计图形为 `04`、Gestalt 为 `05`、通用视觉风格克隆系统为 `06`、跨系统配合链路为 `07`、具体设计项目独立存储在 `99`。
